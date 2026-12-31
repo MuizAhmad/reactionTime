@@ -58,7 +58,7 @@ Pressing early is a false start and restarts the countdown.
 ## Running It
 
 1. Build the circuit using the wiring table.
-2. Open `reaction_game/reaction_game.ino` in the Arduino IDE.
+2. Open reaction_game.ino in the Arduino IDE.
 3. Select **Arduino Uno** and your port.
 4. Click **Upload**.
 
